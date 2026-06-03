@@ -3,7 +3,7 @@
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
 
       <div>
-        <p class="text-ink-ghost text-sm">[Client Full Name] — Criminologist</p>
+        <p class="text-ink-ghost text-sm">Mary Jean R. Sumambot — Criminologist</p>
       </div>
 
       <div class="flex items-center gap-6">

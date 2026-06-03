@@ -215,7 +215,7 @@ interface FileItem {
 
 const sectionRef = ref<HTMLElement | null>(null)
 const boardRef   = ref<HTMLElement | null>(null)
-const cardRefs   = ref<(HTMLElement | null)[]>(new Array(6).fill(null))
+const cardRefs   = ref<(HTMLElement | null)[]>([])
 const visible      = ref(false)
 const flipped      = ref<Record<number, boolean>>({})
 const threads      = ref<{ d: string; length: number }[]>([])
@@ -227,71 +227,116 @@ function flip(i: number) {
 }
 
 const files: FileItem[] = [
+  // ── Row 1 ── col-span-2 + col-span-1
   {
-    year:     '[YYYY — Present]',
-    title:    '[Current Position / Agency]',
-    subtitle: '[Organization Name]',
-    detail:   '[Placeholder — Description of current role, responsibilities, and key achievements in the field.]',
+    year:     '2026 — Present',
+    title:    'Awaiting Training Assignment',
+    subtitle: 'Criminology Graduate',
+    detail:   'Successfully completed the Bachelor of Science in Criminology program. Currently awaiting official deployment and training assignment to a law enforcement or corrections agency. Prepared for field service.',
     kind:     'experience',
     colSpan:  2,
     rot:      -1.5,
-    role:     '[Role / Designation]',
-    tasks:    [
-      '[Placeholder task or responsibility 1]',
-      '[Placeholder task or responsibility 2]',
-    ],
   },
   {
-    year:     '[YYYY — YYYY]',
-    title:    'B.S. Criminology',
-    subtitle: '[University Name]',
-    detail:   '[Placeholder — Degree details, honors, thesis title, or notable academic achievements.]',
-    kind:     'education',
-    colSpan:  1,
-    rot:      2.2,
-  },
-  {
-    year:     '[YYYY — YYYY]',
-    title:    '[Internship / Practicum]',
-    subtitle: '[Agency / Organization]',
-    detail:   '[Placeholder — Description of internship duties, cases handled, and skills gained.]',
+    year:     'Ongoing',
+    title:    'Retail Business Owner',
+    subtitle: 'Self-Employed',
+    detail:   'Manages and operates own retail business alongside academic and professional development pursuits. Develops practical skills in inventory management, customer relations, and day-to-day business operations.',
     kind:     'experience',
     colSpan:  1,
-    rot:      -2.5,
-    role:     '[Intern / Trainee designation]',
+    rot:      2.2,
+    role:     'Owner / Proprietor',
     tasks:    [
-      '[Placeholder internship task 1]',
-      '[Placeholder internship task 2]',
-      '[Placeholder internship task 3]',
+      'Daily operations & inventory management',
+      'Customer service & sales',
+    ],
+  },
+  // ── Row 2 ── col-span-1 + col-span-2
+  {
+    year:     '2022 — 2026',
+    title:    'B.S. Criminology',
+    subtitle: 'Davao Oriental State University — Cateel Extension (DOrSU)',
+    detail:   'Completed the Bachelor of Science in Criminology program, building expertise in criminal investigation, forensic science, law enforcement administration, and criminological theory.',
+    kind:     'education',
+    colSpan:  1,
+    rot:      -2,
+  },
+  {
+    year:     '2025',
+    title:    'Practicum / Internship',
+    subtitle: 'Davao Prison and Penal Farm (DAPECOL)',
+    detail:   'Completed required practicum hours at the Davao Prison and Penal Farm (DAPECOL), gaining hands-on exposure to corrections administration, inmate management, and institutional security protocols.',
+    kind:     'experience',
+    colSpan:  2,
+    rot:      1.8,
+    role:     'Criminology Practicum Intern',
+    tasks:    [
+      'Assisted in daily corrections and security operations',
+      'Observed case monitoring and inmate classification procedures',
+      'Participated in institutional security briefings',
+    ],
+  },
+  // ── Row 3 ── Deputy + two training credentials
+  {
+    year:     '2022 — 2026',
+    title:    'Deputy in Operation',
+    subtitle: 'Student Officer — DAPECOL',
+    detail:   'Served as Deputy in Operation during college — a student-officer post at the Davao Prison and Penal Farm (DAPECOL). Responsibilities included supporting daily institutional operations, maintaining order and discipline, and coordinating with corrections personnel as part of hands-on criminology formation.',
+    kind:     'experience',
+    colSpan:  2,
+    rot:      -1.8,
+    role:     'Student Officer / Deputy in Operation',
+    tasks:    [
+      'Supported daily institutional operations and security routines',
+      'Coordinated with corrections staff during assigned duties',
+      'Applied criminology principles in live corrections environment',
     ],
   },
   {
-    year:     '[YYYY — YYYY]',
-    title:    '[Senior High School]',
-    subtitle: '[School Name]',
-    detail:   '[Placeholder — Senior high school details and relevant strand if applicable.]',
-    kind:     'education',
+    year:     'Graduate',
+    title:    'MS1 & MS2',
+    subtitle: 'Military Science Training',
+    detail:   'Completed MS1 and MS2 — foundational military science courses that develop discipline, leadership, physical fitness, and a strong sense of duty and civic responsibility in student-officers.',
+    kind:     'experience',
     colSpan:  1,
-    rot:      1.8,
-    strand:   '[Strand / Track]',
+    rot:      2.3,
   },
   {
-    year:     '[YYYY — YYYY]',
-    title:    '[Junior High School]',
-    subtitle: '[School Name]',
-    detail:   '[Placeholder — Junior high school details.]',
+    year:     'Graduate',
+    title:    'ARAPT Batch 41 & 42',
+    subtitle: 'Training — Batches 41 & 42',
+    detail:   'Graduated from ARAPT Batches 41 and 42, completing structured training programs in operations, protocols, and professional standards relevant to criminology and corrections service.',
+    kind:     'experience',
+    colSpan:  1,
+    rot:      -2.1,
+  },
+  // ── Row 4 ── col-span-1 + col-span-1 + col-span-1
+  {
+    year:     '2020 — 2022',
+    title:    'Senior High School',
+    subtitle: 'Cateel National Agricultural High School',
+    detail:   'Completed Senior High School at Cateel National Agricultural High School, building the academic foundation for tertiary criminology studies.',
     kind:     'education',
     colSpan:  1,
     rot:      -1.2,
   },
   {
-    year:     '[YYYY — YYYY]',
-    title:    '[Elementary School]',
-    subtitle: '[School Name]',
-    detail:   '[Placeholder — Elementary school details.]',
+    year:     '2016 — 2020',
+    title:    'Junior High School',
+    subtitle: 'Cateel National Agricultural High School',
+    detail:   'Completed Junior High School education, developing foundational academic and civic skills.',
     kind:     'education',
     colSpan:  1,
-    rot:      2.8,
+    rot:      2.5,
+  },
+  {
+    year:     '2010 — 2016',
+    title:    'Elementary Education',
+    subtitle: 'San Alfonso Elementary School',
+    detail:   'Completed primary education at San Alfonso Elementary School, laying the groundwork for a life of learning and public service.',
+    kind:     'education',
+    colSpan:  1,
+    rot:      -2.8,
   },
 ]
 
@@ -371,14 +416,15 @@ onUnmounted(() => {
 
 <style scoped>
 /* ────────────────────────────────────────────────────────────── */
-/*  Legend dots                                                    */
+/*  Legend gems                                                    */
 /* ────────────────────────────────────────────────────────────── */
-.legend-pin {
+.legend-gem {
   display: inline-block;
   width: 10px;
   height: 10px;
-  border-radius: 50%;
+  transform: rotate(45deg);
   flex-shrink: 0;
+  border-radius: 2px;
 }
 .legend-edu { background: var(--accent); }
 .legend-exp { background: var(--accent-gold); }
@@ -388,6 +434,12 @@ onUnmounted(() => {
 /* ────────────────────────────────────────────────────────────── */
 .board-container {
   position: relative;
+  /* Subtle dot grid texture */
+  background-image: radial-gradient(circle, rgba(194,145,58,0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+  padding: 24px;
+  margin: -24px;
+  border-radius: 4px;
 }
 
 /* ────────────────────────────────────────────────────────────── */
@@ -395,7 +447,7 @@ onUnmounted(() => {
 /* ────────────────────────────────────────────────────────────── */
 .card-wrap {
   position: relative;
-  padding-top: 14px; /* room for the pin */
+  padding-top: 18px;
   transform: rotate(var(--rot, 0deg));
   transition:
     transform 0.45s cubic-bezier(.2,.8,.2,1),
@@ -411,21 +463,20 @@ onUnmounted(() => {
   transform: rotate(var(--rot, 0deg));
 }
 
-/* Hover / focus: straighten + lift */
 .card-wrap:hover,
 .card-wrap:focus-within {
-  transform: rotate(0deg) translateY(-5px) !important;
+  transform: rotate(0deg) translateY(-6px) !important;
   z-index: 20;
 }
-/* Box-shadow glow on hover (front face) */
+/* Warm gold glow on hover */
 .card-wrap:hover .card-scene,
 .card-wrap:focus-within .card-scene {
   box-shadow:
-    0 12px 40px rgba(47, 83, 216, 0.18),
-    0 4px  12px rgba(0, 0, 0, 0.45);
+    0 16px 48px rgba(194, 145, 58, 0.16),
+    0 6px  18px rgba(0, 0, 0, 0.5),
+    0 0    0   1px rgba(194, 145, 58, 0.12) inset;
 }
 
-/* Mobile: no rotation */
 @media (max-width: 767px) {
   .card-wrap,
   .card-in {
@@ -438,59 +489,48 @@ onUnmounted(() => {
 }
 
 /* ────────────────────────────────────────────────────────────── */
-/*  Push pin                                                       */
+/*  Jewel (diamond) pin                                           */
 /* ────────────────────────────────────────────────────────────── */
-.pin-ring {
+.gem-wrap {
   position: absolute;
-  top: 2px;
+  top: 0px;
   left: 50%;
   transform: translateX(-50%);
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
+  width: 24px;
+  height: 24px;
   z-index: 30;
   pointer-events: none;
-  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  transition: transform 0.3s ease, filter 0.3s ease;
 }
-.pin-ring-edu {
-  background: var(--accent);
-  box-shadow:
-    0 0 0 3px var(--bg-elevated),
-    0 2px 10px rgba(47, 83, 216, 0.5),
-    0 4px 16px rgba(0,0,0,0.4);
-}
-.pin-ring-exp {
-  background: var(--accent-gold);
-  box-shadow:
-    0 0 0 3px var(--bg-elevated),
-    0 2px 10px rgba(194, 145, 58, 0.5),
-    0 4px 16px rgba(0,0,0,0.4);
-}
-.card-wrap:hover .pin-ring,
-.card-wrap:focus-within .pin-ring {
-  box-shadow:
-    0 0 0 3px var(--bg-elevated),
-    0 0 20px rgba(194, 145, 58, 0.6),
-    0 6px 20px rgba(0,0,0,0.5);
-  transform: translateX(-50%) scale(1.15);
-}
-
-.push-pin {
+.gem {
   position: absolute;
-  top: -1px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 22px;
-  height: 22px;
+  inset: 2px;
+  transform: rotate(45deg);
+  border-radius: 3px;
+}
+.gem-edu {
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--accent) 60%, white 40%), var(--accent) 70%);
+  box-shadow: 0 0 0 2px var(--bg-elevated), 0 3px 12px rgba(47,83,216,0.55), 0 6px 20px rgba(0,0,0,0.45);
+}
+.gem-exp {
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--accent-gold) 55%, white 45%), var(--accent-gold) 70%);
+  box-shadow: 0 0 0 2px var(--bg-elevated), 0 3px 12px rgba(194,145,58,0.55), 0 6px 20px rgba(0,0,0,0.45);
+}
+.gem-shine {
+  position: absolute;
+  top: 4px;
+  left: 5px;
+  width: 5px;
+  height: 5px;
+  background: rgba(255,255,255,0.45);
   border-radius: 50%;
-  z-index: 25;
+  transform: rotate(45deg);
   pointer-events: none;
 }
-.push-edu {
-  background: radial-gradient(circle at 35% 35%, color-mix(in srgb, var(--accent) 90%, white 10%), var(--accent));
-}
-.push-exp {
-  background: radial-gradient(circle at 35% 35%, color-mix(in srgb, var(--accent-gold) 90%, white 10%), var(--accent-gold));
+.card-wrap:hover .gem-wrap,
+.card-wrap:focus-within .gem-wrap {
+  transform: translateX(-50%) scale(1.2) translateY(-1px);
+  filter: brightness(1.15);
 }
 
 /* ────────────────────────────────────────────────────────────── */
@@ -503,35 +543,70 @@ onUnmounted(() => {
   width: 0;
   height: 0;
   border-style: solid;
-  border-width: 0 32px 32px 0;
-  border-color: transparent var(--accent-gold) transparent transparent;
-  opacity: 0.55;
+  border-width: 0 36px 36px 0;
+  border-color: transparent rgba(194,145,58,0.65) transparent transparent;
   pointer-events: none;
   z-index: 5;
+  filter: drop-shadow(-2px 2px 4px rgba(194,145,58,0.2));
 }
 
 /* ────────────────────────────────────────────────────────────── */
-/*  Kind stamp                                                     */
+/*  Card shimmer                                                   */
+/* ────────────────────────────────────────────────────────────── */
+.card-shimmer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03) 0%, transparent 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+.card-shimmer-gold {
+  background: linear-gradient(180deg, rgba(194,145,58,0.05) 0%, transparent 100%);
+}
+
+/* ────────────────────────────────────────────────────────────── */
+/*  Kind stamp — pill style                                        */
 /* ────────────────────────────────────────────────────────────── */
 .kind-stamp {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-size: 9px;
-  letter-spacing: 0.18em;
-  padding: 3px 9px;
-  font-family: var(--font-family-mono);
-  font-weight: 700;
+  letter-spacing: 0.16em;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-family: var(--font-family-serif);
+  font-style: italic;
   width: fit-content;
   line-height: 1.4;
 }
 .stamp-edu {
-  background: rgba(47, 83, 216, 0.12);
-  border: 1px solid rgba(47, 83, 216, 0.35);
-  color: var(--accent);
+  background: rgba(47, 83, 216, 0.1);
+  border: 1px solid rgba(47, 83, 216, 0.3);
+  color: color-mix(in srgb, var(--accent) 80%, white 20%);
 }
 .stamp-exp {
-  background: rgba(194, 145, 58, 0.1);
-  border: 1px solid rgba(194, 145, 58, 0.32);
-  color: var(--accent-gold);
+  background: rgba(194, 145, 58, 0.08);
+  border: 1px solid rgba(194, 145, 58, 0.28);
+  color: color-mix(in srgb, var(--accent-gold) 80%, white 20%);
+}
+
+/* ────────────────────────────────────────────────────────────── */
+/*  Strand chip                                                    */
+/* ────────────────────────────────────────────────────────────── */
+.strand-chip {
+  display: inline-block;
+  font-size: 9px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-line);
+  color: var(--text-muted);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-family: var(--font-family-mono);
 }
 
 /* ────────────────────────────────────────────────────────────── */
@@ -545,11 +620,11 @@ onUnmounted(() => {
     transform 0.65s cubic-bezier(.2,.8,.2,1),
     box-shadow 0.35s ease;
   cursor: pointer;
-  border-radius: 2px;
+  border-radius: 8px;
   outline: none;
 }
 .card-scene:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-gold);
   outline-offset: 3px;
 }
 .card-scene.is-flipped {
@@ -563,27 +638,20 @@ onUnmounted(() => {
   -webkit-backface-visibility: hidden;
   background: var(--bg-elevated);
   border: 1px solid var(--border-line);
-  border-radius: 2px;
+  border-radius: 8px;
   overflow: hidden;
 }
 
 .face-back {
   transform: rotateY(180deg);
   background: var(--bg-surface);
-  border-color: rgba(194, 145, 58, 0.28);
+  border-color: rgba(194, 145, 58, 0.22);
 }
 
 /* ────────────────────────────────────────────────────────────── */
 /*  Gold text helper                                              */
 /* ────────────────────────────────────────────────────────────── */
 .text-gold { color: var(--accent-gold); }
-
-/* ────────────────────────────────────────────────────────────── */
-/*  Thread paths (initial state — drawn via inline style)         */
-/* ────────────────────────────────────────────────────────────── */
-.thread-path {
-  /* initial offset handled via inline :style binding */
-}
 
 /* ────────────────────────────────────────────────────────────── */
 /*  Reduced-motion overrides                                       */

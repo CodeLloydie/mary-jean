@@ -54,15 +54,15 @@
             <span
               :class="['redact-line', { revealed: visible }]"
               :style="{ transitionDelay: visible ? '220ms' : '0ms' }"
-            >[Placeholder</span><br />
+            >Every case,</span><br />
             <span
               :class="['redact-line text-ink-dim', { revealed: visible }]"
               :style="{ transitionDelay: visible ? '410ms' : '0ms' }"
-            >headline</span><br />
+            >every challenge,</span><br />
             <span
               :class="['redact-line', { revealed: visible }]"
               :style="{ transitionDelay: visible ? '600ms' : '0ms' }"
-            >about client]</span>
+            >every honest deal.</span>
           </h2>
 
           <!-- Annotated paragraphs — italic serif + warm gold margin rule -->
@@ -74,7 +74,7 @@
             :style="{ transitionDelay: visible ? '700ms' : '0ms' }"
           >
             <p class="font-serif italic text-ink-dim leading-loose text-lg">
-              [Placeholder — First paragraph describing the criminologist's background, philosophy, or approach to forensic work and criminal investigation.]
+              Mary Jean R. Sumambot is a fresh criminology graduate who steps toward every case with steady nerve — ready to take on whatever criminal investigation and analysis ask of her. During her studies she served as a Deputy in Operation, a student-officer role that sharpened her instincts for discipline, leadership, and institutional service.
             </p>
           </div>
 
@@ -86,7 +86,7 @@
             :style="{ transitionDelay: visible ? '860ms' : '0ms' }"
           >
             <p class="font-serif italic text-ink-dim leading-loose text-lg">
-              [Placeholder — Second paragraph covering academic background, professional affiliations, or notable areas of focus in criminal science.]
+              Alongside her path in forensics she runs a small retail business — open to every honest, lawful opportunity to trade, build, and grow.
             </p>
           </div>
         </div>
@@ -178,20 +178,20 @@ const sectionRef = ref<HTMLElement | null>(null)
 const visible = ref(false)
 
 const roles = [
-  { label: 'Criminology Graduate',   accent: false },
-  { label: 'Aspiring Criminologist', accent: false },
-  { label: 'Small-Business Owner',   accent: true  },
+  { label: 'Criminology Graduate',                 accent: false },
+  { label: 'Aspiring Criminologist',               accent: false },
+  { label: 'Deputy in Operation — College Officer', accent: false },
+  { label: 'Small-Business Owner',                 accent: true  },
 ]
 
-const tags = ['Criminology', 'Criminal-Law', 'Philippines', 'Retail', 'Small-Business']
+const tags = ['Criminology', 'Criminal-Law', 'Philippines', 'Corrections', 'Leadership', 'Retail', 'Small-Business']
 
 const stats = [
-  { value: '[20██]', label: 'Year Graduated',     domain: 'ACA' },
-  { value: '[00]+',  label: 'Seminars Attended',  domain: 'ACA' },
-  { value: '[0]+',   label: 'Internships',         domain: 'EXP' },
-  { value: '[00]+',  label: 'Trainings',           domain: 'EXP' },
-  { value: '[00]+',  label: 'Products Stocked',    domain: 'RET' },
-  { value: '[00]+',  label: 'Orders Fulfilled',    domain: 'RET' },
+  { value: '2026',   label: 'Year Graduated',    domain: 'ACA' },
+  { value: '3',      label: 'Seminars Attended', domain: 'ACA' },
+  { value: '1',      label: 'Internships',        domain: 'EXP' },
+  { value: '3',      label: 'Trainings',          domain: 'EXP' },
+  { value: '1',      label: 'Store Branches',     domain: 'RET' },
 ]
 
 const SCRAMBLE = '0123456789█▓░▒'

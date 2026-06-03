@@ -9,7 +9,7 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
   app: {
     head: {
-      title: '[Client Name] — Criminologist',
+      title: 'Mary Jean R. Sumambot — Criminologist',
       meta: [
         { name: 'description', content: 'Criminologist specializing in forensic science, criminal investigation, and crime analysis.' }
       ],

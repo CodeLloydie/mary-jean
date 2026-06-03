@@ -33,7 +33,7 @@
               </div>
               <!-- Name bottom -->
               <div class="text-center">
-                <p class="text-white/90 text-xl font-medium tracking-[0.2em] uppercase font-serif">[Client Full Name]</p>
+                <p class="text-white/90 text-xl font-medium tracking-[0.2em] uppercase font-serif">Mary Jean R. Sumambot</p>
                 <p class="text-white/40 text-sm tracking-widest uppercase mt-1">Criminologist</p>
               </div>
             </div>
@@ -47,7 +47,7 @@
               <div class="flex-1 flex flex-col justify-between py-8 px-8">
                 <!-- Top: name + title -->
                 <div>
-                  <p class="text-white/90 text-xl font-medium tracking-[0.2em] uppercase font-serif">[Client Full Name]</p>
+                  <p class="text-white/90 text-xl font-medium tracking-[0.2em] uppercase font-serif">Mary Jean R. Sumambot</p>
                   <p class="text-white/40 text-sm tracking-widest uppercase mt-1">Criminologist · Forensic Specialist</p>
                 </div>
 

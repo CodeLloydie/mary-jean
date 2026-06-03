@@ -57,7 +57,7 @@
         <div ref="portraitRef" class="glam-portrait">
           <img
             src="/imgs/2129018f-efab-4a26-9f12-e21073752b0e.jpeg"
-            alt="Mary Jean S. Sumambot"
+            alt="Mary Jean R. Sumambot"
             class="glam-portrait-img"
           />
           <!-- Shine sweep on hover -->
@@ -78,7 +78,7 @@
       </div>
 
       <!-- Screen-reader accessible full name -->
-      <span class="sr-only">Mary Jean S. Sumambot</span>
+      <span class="sr-only">Mary Jean R. Sumambot</span>
 
       <!-- Tagline -->
       <p class="glam-tagline">
