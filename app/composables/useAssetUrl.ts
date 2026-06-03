@@ -1,0 +1,4 @@
+export const useAssetUrl = (path: string) => {
+  const base = (import.meta.env.BASE_URL ?? '/').replace(/\/$/, '')
+  return base + path
+}
